@@ -1,0 +1,14 @@
+{
+  "repo": 1,
+  "name": "lanpai",
+  "what": "Billing bridge and download page for Lanpai Overlay",
+  "kind": "service",
+  "work": {
+    "run": "npm start",
+    "test": "npm test"
+  },
+  "box": {
+    "node": "22",
+    "start": "node server.js"
+  }
+}
